@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎙️ Voice_Assistant
+#  voice-assistant
 
 **A real-time, conversational voice agent built on [LiveKit Agents](https://docs.livekit.io/agents/).**
 Speak naturally, get a spoken answer back, with low latency and clean audio.
