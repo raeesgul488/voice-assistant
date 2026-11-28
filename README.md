@@ -127,16 +127,17 @@ Once the agent is running, connect to a room using the [LiveKit Agents Playgroun
 ## 📁 Project Structure
 
 ```
-.
-├── Agent.py          # Agent definition, session setup, and entrypoint
-├── src/voice_agent/  # Package source
-├── pyproject.toml    # Project metadata and dependencies
-├── uv.lock           # Locked dependency versions
-├── .env.example      # Template for environment variables
-├── .python-version   # Python version pin
-└── README.md
+voice-assistant/
+├── voice_agent/
+│   ├── __init__.py       # Package initialization
+│   └── agent.py          # Core voice assistant logic
+├── .env.example          # Example environment variables template
+├── .gitignore            # Git ignore rules
+├── .python-version       # Pinned Python version
+├── pyproject.toml        # Project metadata and dependencies
+├── README.md             # Project documentation
+└── uv.lock               # Locked dependency versions for uv
 ```
-
 ## 🎛️ Customization
 
 All of the main settings live in `Agent.py`:
