@@ -1,11 +1,13 @@
-from dotenv import load_dotenv
 
+from pathlib import Path
+
+from dotenv import load_dotenv
 from livekit import agents
 from livekit.agents import AgentServer, AgentSession, Agent, inference, room_io, TurnHandlingOptions
 from livekit.plugins import ai_coustics
 
-load_dotenv(".env.local")
-
+env_path = Path(__file__).resolve().parent.parent / ".env"
+load_dotenv(env_path, override=True)
 
 class Assistant(Agent):
     def __init__(self) -> None:
